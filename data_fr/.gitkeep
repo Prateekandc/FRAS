@@ -1,0 +1,14 @@
+This folder holds per-student subdirectories of training images.
+
+Structure expected:
+    data_fr/
+    ├── John_Doe/
+    │   ├── photo_1.jpg
+    │   ├── photo_2.jpg
+    │   └── ...
+    └── Jane_Smith/
+        ├── photo_1.jpg
+        └── ...
+
+⚠️  Real images are excluded from this repository to protect student privacy.
+    See README.md → "Dataset Setup" for instructions on populating this folder.

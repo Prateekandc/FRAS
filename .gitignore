@@ -1,0 +1,43 @@
+# === SENSITIVE / PRIVATE — NEVER COMMIT THESE ===
+
+# Google Service Account Key (contains private credentials)
+*.json
+fras-*.json
+
+# Face encodings (contains biometric data)
+encodings.pkl
+*.pkl
+
+# Face image dataset (contains personal photos)
+data_fr/*/
+data_fr/**/*.jpg
+data_fr/**/*.jpeg
+data_fr/**/*.png
+data_fr/**/*.bmp
+data_fr/**/*.webp
+
+# === PYTHON ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# === IDE / OS ===
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# === LOGS ===
+*.log
+logs/
